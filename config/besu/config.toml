@@ -34,7 +34,7 @@ permissions-nodes-config-file-enabled=true
 permissions-nodes-config-file="/config/permissions_config.toml"
 
 # bootnodes
-bootnodes=["enode://73dc33c3649403d6d1a5499bf0da3acda9dc56ac6a5aa03dfdc6d34760a6ad49cb06c1abd3f2c0b4d2d3b8b57f225b1227820827fe7b6798f716dc8caf43c6a4@10.10.100.11:30303"]
+bootnodes=["enode://a86f9a2f1d36d3f097ed6d15f606478de55ec4f5b29086ba691930d000a5106eaf27ebe352f09b6cb0bf08452ba23d67a06e6ca4785abc26e0b64d9d4924e6ec@10.10.100.11:30303"]
 #bootnodes=["enode://798fd1b9cd0bbf463079e102447ce91c5b9d8244cc208402f0ae2438d491781547f26b97c60795f9ae777bcecd462583808d0d975601eb0bf262235813fa3c89@10.10.100.11:30303"]
 
 
@@ -45,3 +45,8 @@ discovery-enabled=true
 
 # rpc
 rpc-http-api = ["ETH", "NET", "WEB3" , "ADMIN", "DEBUG", "MINER" ]
+
+# fila de transacoes: com a fila padrao (layered), so o no que recebe a transacao a inclui em bloco,
+# e as confirmacoes esperam a vez dele. A fila sequencial propaga e inclui em todos os validadores.
+tx-pool="sequenced"
+tx-pool-limit-by-account-percentage=1
